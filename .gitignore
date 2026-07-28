@@ -1,0 +1,11 @@
+node_modules/
+out/html/
+out/text/
+out/json/
+out/pdf/
+.DS_Store
+*.log
+.playwright-mcp/
+
+# Rendered previews ARE committed so the README images resolve on GitHub:
+!out/preview/

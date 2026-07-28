@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "web",
+    "title": "Web recap",
+    "blurb": "A shareable recap page",
+    "mode": "page"
+  },
+  {
+    "slug": "email",
+    "title": "Email digest",
+    "blurb": "A compact year-in-code email",
+    "mode": "email"
+  }
+]
